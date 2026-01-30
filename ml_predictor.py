@@ -30,7 +30,7 @@ class PortfolioPredictor:
 
         return np.array(X), np.array(y)
 
-    def train_or_load_model(self, train_new_model: bool = True, model_id: int = None) -> None:
+    def train_model(self, train_new_model: bool = True, model_id: int = None) -> None:
         """
         Entrena un nuevo modelo o carga un modelo existente.
 
